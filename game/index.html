@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a golden-hour fishing game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #14202e;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background: radial-gradient(120% 120% at 50% 30%, #2a3550 0%, #101a28 70%);
+  }
+  canvas {
+    display: block; width: min(100vw, calc(100vh * 16 / 9));
+    height: auto; aspect-ratio: 16 / 9; cursor: crosshair;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="lagoon" width="1280" height="720"
+    aria-label="Lantern Tide fishing game. Aim with the mouse, hold and release to cast, click when the exclamation mark appears to hook, then hold to reel while easing off in the red tension zone."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
